@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://willemcoops.github.io/familie-coops/sitemap.xml
